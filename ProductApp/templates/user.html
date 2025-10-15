@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Page</title>
+</head>
+<body>
+    <div class="style">
+        {% for i in product %}
+            <p>{{i.name}}</p>
+            <p>{{i.price}}</p>
+            <p>{{i.Description}}</p>
+            <p>{{i.Type}}</p>
+        {%empty%}
+            <p>No Products Added</p>    
+        {%endfor%}    
+    </div>
+</body>
+</html>

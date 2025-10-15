@@ -1,0 +1,14 @@
+.body{
+    background-color: rgb(236, 230, 223);
+}
+.header{
+    text-align: center;
+
+}
+
+.button{
+    margin: 10px;
+    padding: 10px;
+    display:flex;
+    justify-content: center;
+}
