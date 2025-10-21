@@ -7,11 +7,12 @@
 </head>
 <body>
     <div class="style">
-        {% for i in product %}
-            <p>{{i.name}}</p>
-            <p>{{i.price}}</p>
-            <p>{{i.Description}}</p>
-            <p>{{i.Type}}</p>
+        
+        {% for t in details %}
+            <p>{{t.name}}</p>
+            <p>{{t.price}}</p>
+            <p>{{t.Description}}</p>
+            <!-- <p>{{i.Type}}</p> -->
         {%empty%}
             <p>No Products Added</p>    
         {%endfor%}    
